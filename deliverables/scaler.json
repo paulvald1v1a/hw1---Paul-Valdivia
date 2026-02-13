@@ -1,0 +1,29 @@
+{
+  "feature_names": [
+    "wavelet_transformed_variance",
+    "wavelet_transformed_skewness",
+    "wavelet_transformed_curtosis",
+    "image_entropy"
+  ],
+  "n_features": 4,
+  "mean": [
+    0.3868798482171799,
+    1.870185164276499,
+    1.4369499326499189,
+    -1.1986228276337116
+  ],
+  "scale": [
+    2.8261188381773876,
+    5.907421390947107,
+    4.351249401737614,
+    2.091775509027412
+  ],
+  "var": [
+    7.9869476875011065,
+    34.89762749021945,
+    18.933371356121945,
+    4.375524780166889
+  ],
+  "with_mean": true,
+  "with_std": true
+}
